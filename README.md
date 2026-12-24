@@ -1,5 +1,7 @@
 # SupeRR Selector: reliability under pressure
 
+![The SupeRR Selector page: the 20 most reliable players when the match is on the line](superr-selector-screenshot.png)
+
 An interactive companion to a methodology report: who are the 20 most reliable batters and bowlers in the IPL and T20Is when the match is on the line?
 
 Every ball in the 2022-26 IPL and T20I data pack is scored by how much it could swing the result, using a win-probability Leverage Index. Balls at 1.5 or above are pressure balls, and each player is judged on those against an average player in the identical situation.
